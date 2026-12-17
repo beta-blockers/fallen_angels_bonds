@@ -1,5 +1,7 @@
 # Rule-based selection between fallen angels
 
+**[Read the interactive study on GitHub Pages](https://beta-blockers.github.io/fallen_angels_bonds/)** · [Reproduce the findings](#reproduce-the-findings) · [Browse the results](results/)
+
 This study tests a quarterly rule for ANGL, FALN and IFLN. It reweights bonds of borrowers named in government programs by relative yield. A borrower drops out if its downgrade is less than 21 months old and its accounts show a credit warning. It can return at the first review when either condition clears.
 
 ## Reproduce the findings
@@ -12,7 +14,7 @@ cd fallen_angels_bonds
 python3 reproduce.py
 ```
 
-The command rebuilds the input tables from [archived extracts](source/), runs the portfolio simulations and verifies the six CSV downloads and standalone HTML byte for byte. Open [the published HTML source](docs/index.html) or view the newly generated `build/index.html` in a browser. For a numerical check alone, use `python3 reproduce.py --data-only`. It writes to `build/` and leaves the published files unchanged. Run with assertions enabled. A mismatch stops the run.
+The command rebuilds the input tables from [archived extracts](source/), runs the portfolio simulations and verifies the six CSV downloads and standalone HTML byte for byte. Open the newly generated `build/index.html` in a browser. The published copy lives in [docs/index.html](docs/index.html). For a numerical check alone, use `python3 reproduce.py --data-only`. It writes to `build/` and leaves the published files unchanged. Run with assertions enabled. A mismatch stops the run.
 
 ### Expected cumulative returns
 
@@ -36,7 +38,7 @@ Compare strategies within a fund. Each result covers its own sample and includes
 
 ## Data and method
 
-The [source guide](source/README.md) describes the extraction, dates and coverage. [Fund reports](results/Fallen_Angels_Schedules.csv) contains the 21 snapshots in the return windows. [All schedules](inputs/schedules.csv) also includes four earlier FALN snapshots used to initialize the warning-clearance rule.
+The [source guide](source/README.md) describes the extraction, dates and coverage. The [fund report list](results/Fallen_Angels_Schedules.csv) contains the 21 snapshots in the return windows. [All schedules](inputs/schedules.csv) also includes four earlier FALN snapshots used to initialize the warning-clearance rule.
 
 1. [Prepare inputs](src/prepare.py) parses the archived reports, combines the holdings and selects the first qualifying [policy mention](source/public_mentions.csv). A public body must name the borrower within two years before its downgrade or afterward. For a date range, the full range must qualify.
 2. [Replay the portfolios](src/replay.py) compares each bond with three to five similar-duration peers. The model scales the issuer's weight by a factor from two-thirds to four-thirds based on its yield rank. It keeps the group's total weight fixed. Annual figures become usable only after their recorded availability date.
