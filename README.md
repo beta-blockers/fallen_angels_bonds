@@ -9,10 +9,10 @@ Use Python 3.9 or newer with the standard library. No API keys, external dataset
 ```sh
 git clone https://github.com/beta-blockers/fallen_angels_bonds.git
 cd fallen_angels_bonds
-python3 reproduce.py --data-only
+python3 reproduce.py
 ```
 
-The command rebuilds the input tables from [archived extracts](source/), runs the portfolio simulations and checks the six article CSVs byte for byte. It writes to `build/` and leaves the published files unchanged. Run with assertions enabled. A mismatch stops the run.
+The command rebuilds the input tables from [archived extracts](source/), runs the portfolio simulations and verifies the six CSV downloads and standalone HTML byte for byte. Open [the published HTML source](docs/index.html) or view the newly generated `build/index.html` in a browser. For a numerical check alone, use `python3 reproduce.py --data-only`. It writes to `build/` and leaves the published files unchanged. Run with assertions enabled. A mismatch stops the run.
 
 ### Expected cumulative returns
 
@@ -42,6 +42,14 @@ The [source guide](source/README.md) describes the extraction, dates and coverag
 2. [Replay the portfolios](src/replay.py) compares each bond with three to five similar-duration peers. The model scales the issuer's weight by a factor from two-thirds to four-thirds based on its yield rank. It keeps the group's total weight fixed. Annual figures become usable only after their recorded availability date.
 3. [Check the cutoff](src/window_sweep.py) recalculates the age-window tests. The 21-month cutoff was selected in sample. Adjacent cutoffs can produce the same portfolio. The full sensitivity grid is in `build/Fallen_Angels_Age_Windows.csv`.
 4. [Attribute performance](src/study.py) adds the change in priced bond contributions to the ETF's total return. It links each quarterly difference using strategy growth before that quarter and benchmark growth afterward. The resulting contributions sum to the cumulative difference.
-5. [Calculate the figures](src/report.py) derives [table values](results/figure_values.csv) from the recomputed results. [Tests](tests/test_study.py) check the review dates, coverage, issuer decisions, compounding and attribution.
+5. [Calculate the figures](src/report.py) derives [table values](results/figure_values.csv) from the recomputed results and fills the [article template](site/article.html.in). The template includes the article text, fonts, graphics, styles and interactive table. [Tests](tests/test_study.py) check the review dates, coverage, issuer decisions, compounding and attribution.
 
 **Limits.** The analysis is retrospective. Some fund reports appeared after the dates of their holdings. Of 460 eligible bond observations, 459 have a verified closing price or payment. The model retains the ETF contribution for one Perrigo bond in the quarter ending October 2024. ANGL and FALN use rounded market-price returns. IFLN uses NAV returns. The short histories and small number of affected issuers limit what can be inferred about future returns.
+
+## Related research
+
+The [earlier interactive report on beta-correcting ETFs](https://beta-blockers.github.io/beta-correcting-invest-public/) asks how thematic funds can reward improvements in corporate decisions. This study applies that question to the debt of borrowers named in government programs.
+
+## Credits
+
+The page follows the [Beta Trap research design](https://beta-blockers.github.io/beta-correcting-invest-public/). The embedded design and font license notices are preserved in the HTML.
