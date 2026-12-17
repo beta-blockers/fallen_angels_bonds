@@ -1,0 +1,11 @@
+fund,end,issuer_id,maturity,cpn_pct,mark_date,kind,par,value_usd,source,confirmation
+ANGL,2024-01-31,methanex,2024-12-01,4.25,2024-01-31,FALN,3000000,2955734,https://www.sec.gov/Archives/edgar/data/1100663/000175272424070914/NPORT_2QGU_29105045_0124.htm,
+ANGL,2024-01-31,perrigo,2024-12-15,3.90,2024-01-31,FALN,2000000,1959701,https://www.sec.gov/Archives/edgar/data/1100663/000175272424070914/NPORT_2QGU_29105045_0124.htm,
+ANGL,2025-07-31,vornado,2026-06-01,2.15,2025-07-31,FALN,5000000,4860258,https://www.sec.gov/Archives/edgar/data/1100663/000141036825010164/NPORT_2QGU_98668620_0725.htm,
+FALN,2024-07-31,methanex,2024-12-01,4.25,2024-07-31,iBonds 2024 HY,9059000,9004820,https://www.sec.gov/Archives/edgar/data/1100663/000175272424222536/NPORT_0BXQ_66823799_0724.htm,
+FALN,2024-07-31,perrigo,2024-12-15,3.90,2024-07-31,iBonds 2024 HY,10660000,10561380,https://www.sec.gov/Archives/edgar/data/1100663/000175272424222536/NPORT_0BXQ_66823799_0724.htm,
+FALN,2024-07-31,vornado,2025-01-15,3.50,2024-07-31,iBonds 2025 HY,5877000,5811016,https://www.sec.gov/Archives/edgar/data/1100663/000175272424222530/NPORT_0BXR_24263173_0724.htm,
+FALN,2025-01-31,zf,2025-04-29,4.75,2025-01-31,iShares 0-5 Year HY,8316000,8295210,https://www.sec.gov/Archives/edgar/data/1100663/000175272425070889/NPORT_2QA7_97571358_0125.htm,
+FALN,2025-07-31,western,2026-02-15,4.75,2025-07-31,iBonds 2026 HY,9502000,9479510,https://www.sec.gov/Archives/edgar/data/1100663/000141036825010103/NPORT_0B0P_66108686_0725.htm,
+FALN,2026-01-31,vornado,2026-06-01,2.15,2026-01-31,iBonds 2026 HY,17717000,17579258,https://www.sec.gov/Archives/edgar/data/1100663/000141036826031733/NPORT_0B0P_11614934_0126.htm,
+FALN,2026-07-31,alcoa,2028-05-15,6.125,2026-05-15,redemption,100,100,https://investors.alcoa.com/press-releases/press-release-details/2026/Alcoa-Corporation-Announces-Intention-to-Redeem-in-Full-219-million-of-Outstanding-6-125-Notes-due-2028/default.aspx,https://www.sec.gov/Archives/edgar/data/1675149/000119312526437885/aa-20260930.htm

@@ -1,0 +1,4 @@
+fund,end,issuer_id,maturity,cpn_pct,mark_date,kind,par,value_usd,source,confirmation
+FALN,2026-07-31,seagate,2031-01-15,4.125,2026-07-31,DFA Global Core Plus Real Return Portfolio,500000,473125,https://www.sec.gov/Archives/edgar/data/355437/000141036826098383/primary_doc.xml,https://investors.seagate.com/creditor-relations/financing-detail/default.aspx
+ANGL,2025-01-31,perrigo,2026-03-15,4.375,2024-10-02,redemption range,100,,https://www.sec.gov/Archives/edgar/data/1585364/000158536424000141/prgo-20240928.htm,https://www.sec.gov/Archives/edgar/data/1585364/000119312516499608/d158227dex41.htm
+FALN,2025-01-31,perrigo,2026-03-15,4.375,2024-10-02,redemption range,100,,https://www.sec.gov/Archives/edgar/data/1585364/000158536424000141/prgo-20240928.htm,https://www.sec.gov/Archives/edgar/data/1585364/000119312516499608/d158227dex41.htm

@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+/build/
+.DS_Store
+.ruff_cache/
+.venv/

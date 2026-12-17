@@ -1,0 +1,83 @@
+issuer_id,period_end,usable_after,clock,currency,ebitda,interest,net_debt,report_url,index_url
+sealed,2021-12-31,2022-02-22,EDGAR,USD,1061,174.7,3213,https://www.sec.gov/Archives/edgar/data/1012100/000162828022003294/see-20211231.htm,https://www.sec.gov/Archives/edgar/data/1012100/000162828022003294/0001628280-22-003294-index.htm
+sealed,2022-12-31,2023-02-21,EDGAR,USD,1147,169.5,3296,https://www.sec.gov/Archives/edgar/data/1012100/000162828023004277/see-20221231.htm,https://www.sec.gov/Archives/edgar/data/1012100/000162828023004277/0001628280-23-004277-index.htm
+sealed,2023-12-31,2024-02-27,EDGAR,USD,1056,277.5,4440,https://www.sec.gov/Archives/edgar/data/1012100/000162828024007271/see-20231231.htm,https://www.sec.gov/Archives/edgar/data/1012100/000162828024007271/0001628280-24-007271-index.htm
+sealed,2024-12-31,2025-02-26,EDGAR,USD,1045,288,4137,https://www.sec.gov/Archives/edgar/data/1012100/000162828025008091/see-20241231.htm,https://www.sec.gov/Archives/edgar/data/1012100/000162828025008091/0001628280-25-008091-index.htm
+sealed,2025-12-31,2026-03-02,EDGAR,USD,1032,264.9,3756,https://www.sec.gov/Archives/edgar/data/1012100/000101210026000016/see-20251231.htm,https://www.sec.gov/Archives/edgar/data/1012100/000101210026000016/0001012100-26-000016-index.htm
+bombardier,2021-12-31,2022-04-30,120-day lag,USD,336,599,5641,https://www.annualreports.com/HostedData/AnnualReportArchive/B/TSX_BBD_2021.pdf,
+bombardier,2022-12-31,2023-04-30,120-day lag,USD,608,495,5137,https://www.annualreports.com/HostedData/AnnualReportArchive/B/TSX_BBD_2022.pdf,
+bombardier,2023-12-31,2024-04-29,120-day lag,USD,933,435,4461,https://www.annualreports.com/HostedData/AnnualReportArchive/B/TSX_BBD_2023.pdf,
+bombardier,2024-12-31,2025-04-30,120-day lag,USD,1069,447,4314,https://financialfilings.com/filings/bombardier-inc/annual-report/2025/13768605/,
+bombardier,2025-12-31,2026-02-16,report buffer,USD,1275,408,3417,https://financialfilings.com/filings/bombardier-inc/annual-report/2026/47674615/,
+transalta,2021-12-31,2022-04-30,120-day lag,CAD,1166,256,3055,,
+transalta,2022-12-31,2023-04-30,120-day lag,CAD,1241,286,3274,https://www.sec.gov/Archives/edgar/data/1144800/000114480023000008/a20221231tacannualreport.htm,
+transalta,2023-12-31,2024-04-29,120-day lag,CAD,1710,281,3865,https://www.sec.gov/Archives/edgar/data/1144800/000114480024000009/a20231231_tacxintegrated.htm,
+transalta,2024-12-31,2025-04-30,120-day lag,CAD,1199,324,4222,https://www.sec.gov/Archives/edgar/data/1144800/000114480025000006/tac-20241231.htm,
+transalta,2025-12-31,2026-02-27,report buffer,CAD,820,347,4138,https://www.sec.gov/Archives/edgar/data/1144800/000114480026000015/tac-20251231.htm,
+tenet,2021-12-31,2022-02-18,EDGAR,USD,3417,923,14407,https://www.sec.gov/Archives/edgar/data/70318/000007031822000013/thc-20211231.htm,https://www.sec.gov/Archives/edgar/data/70318/000007031822000013/0000070318-22-000013-index.htm
+tenet,2022-12-31,2023-02-21,EDGAR,USD,3326,890,15444,https://www.sec.gov/Archives/edgar/data/70318/000007031823000010/thc-20221231.htm,https://www.sec.gov/Archives/edgar/data/70318/000007031823000010/0000070318-23-000010-index.htm
+tenet,2023-12-31,2024-02-16,EDGAR,USD,3675,901,14937,https://www.sec.gov/Archives/edgar/data/70318/000007031824000016/thc-20231231.htm,https://www.sec.gov/Archives/edgar/data/70318/000007031824000016/0000070318-24-000016-index.htm
+tenet,2024-12-31,2025-02-18,EDGAR,USD,4036,826,11258,https://www.sec.gov/Archives/edgar/data/70318/000007031825000009/thc-20241231.htm,https://www.sec.gov/Archives/edgar/data/70318/000007031825000009/0000070318-25-000009-index.htm
+tenet,2025-12-31,2026-04-30,120-day lag,USD,4635,821,11486,,
+methanex,2021-12-31,2022-03-31,report buffer,USD,961.52,144.41,1943,https://www.methanex.com/wp-content/uploads/2023/02/2021_Methanex_FS_SEDAR.pdf,
+methanex,2022-12-31,2023-03-31,report buffer,USD,864.35,130.75,2164,https://www.methanex.com/wp-content/uploads/2023/03/2022-Methanex-Financials.pdf,
+methanex,2023-12-31,2024-03-31,report buffer,USD,524.64,117.37,2556,https://www.methanex.com/wp-content/uploads/2023-Annual-Report-Financial-Section-Only.pdf,
+methanex,2024-12-31,2025-03-31,report buffer,USD,661.33,132.63,2341,https://www.methanex.com/wp-content/uploads/2024-Annual-Report-Financial-Statments-Only.pdf,
+methanex,2025-12-31,2026-03-31,report buffer,USD,834.93,219.69,3083,https://www.methanex.com/wp-content/uploads/2025-Annual-Report-Financial-Statements-Only.pdf,
+macys,2022-01-29,2022-03-25,EDGAR,USD,2970,255,5011,https://www.sec.gov/Archives/edgar/data/794367/000156459022011726/m-10k_20220129.htm,https://www.sec.gov/Archives/edgar/data/794367/000156459022011726/0001564590-22-011726-index.htm
+macys,2023-01-28,2023-03-24,EDGAR,USD,2262,162,5432,https://www.sec.gov/Archives/edgar/data/794367/000162828023009154/m-20230128.htm,https://www.sec.gov/Archives/edgar/data/794367/000162828023009154/0001628280-23-009154-index.htm
+macys,2024-02-03,2024-03-22,EDGAR,USD,1891,135,5308,https://www.sec.gov/Archives/edgar/data/794367/000162828024012734/m-20240203.htm,https://www.sec.gov/Archives/edgar/data/794367/000162828024012734/0001628280-24-012734-index.htm
+macys,2025-02-01,2025-03-21,EDGAR,USD,1484,115,4767,https://www.sec.gov/Archives/edgar/data/794367/000162828025014315/m-20250201.htm,https://www.sec.gov/Archives/edgar/data/794367/000162828025014315/0001628280-25-014315-index.htm
+macys,2026-01-31,2026-03-27,EDGAR,USD,1420,97,4321,https://www.sec.gov/Archives/edgar/data/794367/000162828026021721/m-20260131.htm,https://www.sec.gov/Archives/edgar/data/794367/000162828026021721/0001628280-26-021721-index.htm
+perrigo,2021-12-31,2022-03-01,EDGAR,USD,915.6,119.7,1829,https://www.sec.gov/Archives/edgar/data/1585364/000158536422000011/prgo-20211231.htm,https://www.sec.gov/Archives/edgar/data/1585364/000158536422000011/0001585364-22-000011-index.htm
+perrigo,2022-12-31,2023-02-28,EDGAR,USD,531.5,140.7,3721,https://www.sec.gov/Archives/edgar/data/1585364/000158536423000006/prgo-20221231.htm,https://www.sec.gov/Archives/edgar/data/1585364/000158536423000006/0001585364-23-000006-index.htm
+perrigo,2023-12-31,2024-02-27,EDGAR,USD,648.1,201.2,3528,https://www.sec.gov/Archives/edgar/data/1585364/000158536424000009/prgo-20231231.htm,https://www.sec.gov/Archives/edgar/data/1585364/000158536424000009/0001585364-24-000009-index.htm
+perrigo,2024-12-31,2025-02-28,EDGAR,USD,647.2,216.7,3264,https://www.sec.gov/Archives/edgar/data/1585364/000158536425000014/prgo-20241231.htm,https://www.sec.gov/Archives/edgar/data/1585364/000158536425000014/0001585364-25-000014-index.htm
+perrigo,2025-12-31,2026-02-26,EDGAR,USD,679.7,200.4,3319,https://www.sec.gov/Archives/edgar/data/1585364/000158536426000009/prgo-20251231.htm,https://www.sec.gov/Archives/edgar/data/1585364/000158536426000009/0001585364-26-000009-index.htm
+safeway,2022-02-26,2022-04-26,EDGAR,USD,4252,478.1,11120,https://www.sec.gov/Archives/edgar/data/1646972/000114036123030649/ny20006801x3_ars.pdf,https://www.sec.gov/Archives/edgar/data/1646972/000164697222000031/0001646972-22-000031-index.htm
+safeway,2023-02-25,2023-04-25,EDGAR,USD,4075,469.6,14484,https://www.sec.gov/Archives/edgar/data/1646972/000164697223000045/aci-20230225.htm,https://www.sec.gov/Archives/edgar/data/1646972/000164697223000045/0001646972-23-000045-index.htm
+safeway,2024-02-24,2024-04-22,EDGAR,USD,4057,508,14027,https://www.sec.gov/Archives/edgar/data/1646972/000164697224000060/aci-20240224.htm,https://www.sec.gov/Archives/edgar/data/1646972/000164697224000060/0001646972-24-000060-index.htm
+safeway,2025-02-22,2025-04-21,EDGAR,USD,3747,469.9,13848,https://www.sec.gov/Archives/edgar/data/1646972/000164697225000052/aci-20250222.htm,https://www.sec.gov/Archives/edgar/data/1646972/000164697225000052/0001646972-25-000052-index.htm
+telecom,2021-12-31,2022-04-30,120-day lag,EUR,5383,1185,24823,,
+telecom,2022-12-31,2023-04-30,120-day lag,EUR,4980,1321,27113,https://www.gruppotim.it/content/dam/gt/investitori/doc---avvisi/anno-2023/eng/Annual-report-2022.pdf,
+telecom,2023-12-31,2024-04-29,120-day lag,EUR,4571,1558,27668,https://www.gruppotim.it/content/dam/gt/investitori/doc---avvisi/anno-2024/eng/Annual-report-2023.pdf,
+telecom,2024-12-31,2025-04-30,120-day lag,EUR,4220,1350,10972,https://www.gruppotim.it/content/dam/gt/investitori/doc---report-finanziari/2024/Annual%20report%202024.pdf,
+telecom,2025-12-31,2026-04-30,120-day lag,EUR,3677,957,10492,https://www.gruppotim.it/content/dam/gt/investitori/doc---report-finanziari/2025/Annual%20report%202025.pdf,
+hudson,2021-12-31,2022-04-30,120-day lag,USD,428.38,121.94,4127,,
+hudson,2022-12-31,2023-02-10,EDGAR,USD,474.02,149.9,4787,https://www.sec.gov/Archives/edgar/data/1496264/000148251223000048/hpp-20221231.htm,https://www.sec.gov/Archives/edgar/data/1496264/000148251223000048/0001482512-23-000048-index.htm
+hudson,2023-12-31,2024-02-16,EDGAR,USD,383.85,214.42,4294,https://www.sec.gov/Archives/edgar/data/1482512/000148251224000029/hpp-20231231.htm,https://www.sec.gov/Archives/edgar/data/1482512/000148251224000029/0001482512-24-000029-index.htm
+hudson,2024-12-31,2025-02-25,EDGAR,USD,263.34,177.39,4556,https://www.sec.gov/Archives/edgar/data/1496264/000148251225000029/hpp-20241231.htm,https://www.sec.gov/Archives/edgar/data/1496264/000148251225000029/0001482512-25-000029-index.htm
+hudson,2025-12-31,2026-02-27,EDGAR,USD,296.19,172.22,3621,https://www.sec.gov/Archives/edgar/data/1482512/000148251226000038/hpp-20251231.htm,https://www.sec.gov/Archives/edgar/data/1482512/000148251226000038/0001482512-26-000038-index.htm
+vornado,2021-12-31,2022-04-30,120-day lag,USD,764.04,207.37,7289,,
+vornado,2022-12-31,2023-02-13,EDGAR,USD,891.85,279.34,8101,https://www.sec.gov/Archives/edgar/data/1040765/000089968923000010/vno-20221231.htm,https://www.sec.gov/Archives/edgar/data/1040765/000089968923000010/0000899689-23-000010-index.htm
+vornado,2023-12-31,2024-02-12,EDGAR,USD,760.15,338.23,7905,https://www.sec.gov/Archives/edgar/data/1040765/000089968924000005/vno-20231231.htm,https://www.sec.gov/Archives/edgar/data/1040765/000089968924000005/0000899689-24-000005-index.htm
+vornado,2024-12-31,2025-02-10,EDGAR,USD,820.8,348.52,8220,https://www.sec.gov/Archives/edgar/data/1040765/000089968925000004/vno-20241231.htm,https://www.sec.gov/Archives/edgar/data/1040765/000089968925000004/0000899689-25-000004-index.htm
+vornado,2025-12-31,2026-02-09,EDGAR,USD,788.11,330.4,7083,https://www.sec.gov/Archives/edgar/data/1040765/000089968926000009/vno-20251231.htm,https://www.sec.gov/Archives/edgar/data/1040765/000089968926000009/0000899689-26-000009-index.htm
+ses,2021-12-31,2022-04-30,120-day lag,EUR,1080,121,2565,,
+ses,2022-12-31,2023-04-30,120-day lag,EUR,1086,124,3346,,
+ses,2023-12-31,2024-04-29,120-day lag,EUR,1006,98,1291,,
+ses,2024-12-31,2025-04-30,120-day lag,EUR,1003,124,1050,,
+ses,2025-12-31,2026-04-30,120-day lag,EUR,1127,258,5856,https://www.ses.com/sites/ses_v2/files/investor-files/2026-03/2603_FY_25_AnalystPresentation_Final.pdf#page=17,
+whirlpool,2021-12-31,2022-04-30,120-day lag,USD,2775,175,2987,,
+whirlpool,2022-12-31,2023-04-30,120-day lag,USD,1786,190,6241,,
+whirlpool,2023-12-31,2024-04-29,120-day lag,USD,1508,351,6273,,
+whirlpool,2024-12-31,2025-02-13,EDGAR,USD,1189,358,6062,https://www.sec.gov/Archives/edgar/data/106640/000010664025000011/whr-20241231.htm,https://www.sec.gov/Archives/edgar/data/106640/000010664025000011/0000106640-25-000011-index.htm
+whirlpool,2025-12-31,2026-02-11,EDGAR,USD,1037,341,6687,https://www.sec.gov/Archives/edgar/data/106640/000010664026000009/whr-20251231.htm,https://www.sec.gov/Archives/edgar/data/106640/000010664026000009/0000106640-26-000009-index.htm
+cleveland-cliffs,2021-12-31,2022-04-30,120-day lag,USD,5139,337,5190,,
+cleveland-cliffs,2022-12-31,2023-04-30,120-day lag,USD,3127,276,4242,,
+cleveland-cliffs,2023-12-31,2024-02-08,EDGAR,USD,1973,289,3413,https://www.sec.gov/Archives/edgar/data/764065/000076406524000038/clf-20231231.htm,https://www.sec.gov/Archives/edgar/data/764065/000076406524000038/0000764065-24-000038-index.htm
+cleveland-cliffs,2024-12-31,2025-02-25,EDGAR,USD,687,370,7747,https://www.sec.gov/Archives/edgar/data/764065/000076406525000058/clf-20241231.htm,https://www.sec.gov/Archives/edgar/data/764065/000076406525000058/0000764065-25-000058-index.htm
+cleveland-cliffs,2025-12-31,2026-04-30,120-day lag,USD,-135,594,7908,,
+western,2022-07-31,2022-11-28,120-day lag,USD,3589,304,4692,,
+western,2023-06-30,2023-08-22,EDGAR,USD,10,310,5331,https://www.sec.gov/Archives/edgar/data/106040/000010604023000024/wdc-20230630.htm,https://www.sec.gov/Archives/edgar/data/106040/000010604023000024/0000106040-23-000024-index.htm
+western,2024-06-28,2024-08-20,EDGAR,USD,460,414,6044,https://www.sec.gov/Archives/edgar/data/106040/000010604024000031/wdc-20240628.htm,https://www.sec.gov/Archives/edgar/data/106040/000010604024000031/0000106040-24-000031-index.htm
+western,2025-06-30,2025-10-28,120-day lag,USD,2473,357,2384,,
+alcoa,2021-12-31,2022-04-30,120-day lag,USD,2745,195,87,,
+alcoa,2022-12-31,2023-04-30,120-day lag,USD,2099,106,533,,
+alcoa,2023-12-31,2024-04-29,120-day lag,USD,556,107,1058,,
+alcoa,2024-12-31,2025-02-20,EDGAR,USD,1565,156,1718,https://www.sec.gov/Archives/edgar/data/1675149/000095017025024242/aa-20241231.htm,https://www.sec.gov/Archives/edgar/data/1675149/000095017025024242/0000950170-25-024242-index.htm
+alcoa,2025-12-31,2026-02-26,EDGAR,USD,1943,158,-238,https://www.sec.gov/Archives/edgar/data/1675149/000119312526077167/aa-20251231.htm,https://www.sec.gov/Archives/edgar/data/1675149/000119312526077167/0001193125-26-077167-index.htm
+seagate,2022-07-31,2022-11-28,120-day lag,USD,2409,249,5014,,
+seagate,2023-06-30,2023-10-28,120-day lag,USD,304,313,5049,,
+seagate,2024-06-30,2024-10-28,120-day lag,USD,686,332,4715,,
+seagate,2025-06-27,2025-08-01,EDGAR,USD,2166,321,4482,https://www.sec.gov/Archives/edgar/data/1137789/000113778925000157/stx-20250627.htm,https://www.sec.gov/Archives/edgar/data/1137789/000113778925000157/0001137789-25-000157-index.htm

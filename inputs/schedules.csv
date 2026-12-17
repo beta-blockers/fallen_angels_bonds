@@ -1,0 +1,26 @@
+fund,as_of,source,nav_usd,origin,peer_rows,linked_rows,bond_total_usd,reconciliation,url
+ANGL,2023-07-31,A2307,2959637002.0,original,156,24,,,https://www.sec.gov/Archives/edgar/data/1137360/000175272423219955/NPORT_VEAH_99743032_0723.htm
+ANGL,2023-10-31,A2310,2349651527,additional,156,24,2309387848,Matches reported debt total in USD.,https://www.sec.gov/Archives/edgar/data/1137360/000093041324000048/c107458_ncsrs.htm
+ANGL,2024-01-31,A2401,3088531372.0,original,138,27,,,https://www.sec.gov/Archives/edgar/data/1137360/000175272424057142/NPORT_VEAH_98767497_0124.htm
+ANGL,2024-04-30,A2404,2926344524,additional,130,27,2868563867,Matches reported debt total in USD.,https://www.sec.gov/Archives/edgar/data/1137360/000093041324002032/c109216_ncsr.htm
+ANGL,2024-07-31,A2407,3011399861.0,original,116,27,,,https://www.sec.gov/Archives/edgar/data/1137360/000175272424207214/NPORT_VEAH_40944469_0724.htm
+ANGL,2024-10-31,A2410,3048697553,additional,122,26,2991014349,Matches reported debt total in USD.,https://www.sec.gov/Archives/edgar/data/1137360/000093041325000038/c110670_ncsrs-ixbrl.htm
+ANGL,2025-01-31,A2501,3011588194.0,original,113,26,,,https://www.sec.gov/Archives/edgar/data/1137360/000175272425062852/NPORT_VEAH_64525958_0125.htm
+ANGL,2025-04-30,A2504,2801978351,additional,132,25,2742145706,Matches reported debt total in USD.,https://www.sec.gov/Archives/edgar/data/1137360/000093041325002126/c113018_ncsr-ixbrl.htm
+ANGL,2025-07-31,A2507,2966505315.0,original,124,29,,,https://www.sec.gov/Archives/edgar/data/1137360/000141036825009108/NPORT_VEAH_92561081_0725.htm
+ANGL,2025-10-31,A2510,3085830578,additional,118,29,3013204404,Matches reported debt total in USD.,https://www.sec.gov/Archives/edgar/data/1137360/000093041326000058/c114691_ncsrs-ixbrl.htm
+ANGL,2026-01-31,A2601,3122104341.0,original,108,31,,,https://www.sec.gov/Archives/edgar/data/1137360/000141036826033192/NPORT_VEAH_15054630_0126.htm
+ANGL,2026-04-30,A2604,3065790808,additional,130,31,3006745458,Matches reported debt total in USD.,https://www.sec.gov/Archives/edgar/data/1137360/000093041326002036/c116722_ncsr-ixbrl.htm
+ANGL,2026-07-31,A2607,3055008954.0,original,124,31,,,https://www.sec.gov/Archives/edgar/data/1137360/000141036826100086/NPORT_VEAH_92415655_0726.htm
+FALN,2023-07-31,F2307,1394741249.0,original,212,28,,,https://www.sec.gov/Archives/edgar/data/1100663/000175272423216379/NPORT_2QGU_73363035_0723.htm
+FALN,2024-01-31,F2401,1663704538.0,original,193,36,,,https://www.sec.gov/Archives/edgar/data/1100663/000175272424070914/NPORT_2QGU_29105045_0124.htm
+FALN,2024-07-31,F2407,1678440151.0,original,173,36,,,https://www.sec.gov/Archives/edgar/data/1100663/000175272424222580/NPORT_2QGU_83652982_0724.htm
+FALN,2025-01-31,F2501,1991227873.0,original,153,31,,,https://www.sec.gov/Archives/edgar/data/1100663/000175272425071008/NPORT_2QGU_47377667_0125.htm
+FALN,2025-07-31,F2507,1836339092.0,original,160,38,,,https://www.sec.gov/Archives/edgar/data/1100663/000141036825010164/NPORT_2QGU_98668620_0725.htm
+FALN,2025-10-31,F2510,1778263512,additional,151,37,1731302234,Matches reported debt total in USD.,https://www.blackrock.com/us/individual/literature/annual-financial-statements/afs-ishares-high-yield-bonds-etfs-10-31-en.pdf#page=56
+FALN,2026-01-31,F2601,1870660197.0,original,149,39,,,https://www.sec.gov/Archives/edgar/data/1100663/000141036826031735/NPORT_2QGU_27647662_0126.htm
+FALN,2026-04-30,F2604,1822218926.98,additional,161,38,1773578272.69,Each line vs percentage of NAV. Two cash funds removed.,https://www.sec.gov/Archives/edgar/data/1100663/000141036826066796/xslFormNPORT-P_X01/primary_doc.xml
+FALN,2026-07-31,F2607,1604116722.0,original,152,37,,,https://www.sec.gov/Archives/edgar/data/1100663/000141036826099835/NPORT_2QGU_38985224_0726.htm
+IFLN,2026-02-28,I2602,398934285.58,original,91,26,,,https://www.sec.gov/Archives/edgar/data/1378872/000137887226000892/xslFormNPORT-P_X01/primary_doc.xml
+IFLN,2026-05-31,I2605,320007395.76,original,115,26,,,https://www.sec.gov/Archives/edgar/data/1378872/000137887226001351/xslFormNPORT-P_X01/primary_doc.xml
+IFLN,2026-08-31,I2608,301408092.45,original,114,27,,,https://www.sec.gov/Archives/edgar/data/1378872/000137887226001839/xslFormNPORT-P_X01/primary_doc.xml

@@ -1,0 +1,3 @@
+fund,end,issuer_id,maturity,cpn_pct,mark_date,kind,par,value_usd,source,confirmation
+FALN,2025-10-31,vornado,2026-06-01,2.15,2025-10-31,iShares 0-5 Year HY,3160000,3114588,https://www.blackrock.com/us/individual/literature/annual-financial-statements/afs-ishares-high-yield-bonds-etfs-10-31-en.pdf#page=16,
+FALN,2026-04-30,seagate,2031-01-15,4.13,2026-04-30,DFA Global Core Plus Real Return Portfolio,500000,482900,https://www.sec.gov/Archives/edgar/data/355437/000141036826065087/primary_doc.xml,https://investors.seagate.com/creditor-relations/financing-detail/default.aspx

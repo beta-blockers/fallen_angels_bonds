@@ -1,0 +1,103 @@
+field,value
+debt_0,"6,273"
+earn_0,"1,508"
+interest_0,351
+leverage_0,4.16×
+coverage_0,4.30×
+debt_1,"6,062"
+earn_1,"1,189"
+interest_1,358
+leverage_1,5.10×
+coverage_1,3.32×
+debt_2,"6,687"
+earn_2,"1,037"
+interest_2,341
+leverage_2,6.45×
+coverage_2,3.04×
+debt_fall,3.4%
+ebitda_fall,21.2%
+debt_needed,1.33
+debt_paid,211
+w_date_0,2025-05-01
+w_label_0,"May 1, 2025"
+w_date_1,2025-07-31
+w_label_1,"July 31, 2025"
+w_date_2,2025-12-15
+w_label_2,"December 15, 2025"
+w_date_3,2026-01-31
+w_label_3,"January 31, 2026"
+w_date_4,2027-02-01
+w_label_4,"February 1, 2027"
+w_next,"April 30, 2027"
+w_filing,"February 11, 2026"
+h_month_0,2024-01
+h_label_0,January 2024
+h_age_0,7
+h_month_1,2024-04
+h_label_1,April 2024
+h_age_1,10
+h_month_2,2024-07
+h_label_2,July 2024
+h_age_2,13
+h_month_3,2024-10
+h_label_3,October 2024
+h_age_3,16
+h_month_4,2025-01
+h_label_4,January 2025
+h_age_4,19
+h_month_5,2025-04
+h_label_5,April 2025
+h_age_5,22
+h_clear,April 2026
+h_gap,610
+h_return,17.72%
+h_other,5.13%
+hold_hudson,13.4
+return_Etf_ANGL,24.67%
+yield_Etf_ANGL,−16.5
+return_Yield_ANGL,24.83%
+etf_Yield_ANGL,+16.5
+return_Recent21_ANGL,26.67%
+yield_Recent21_ANGL,+184.3
+etf_Recent21_ANGL,+200.8
+return_WaitForClear_ANGL,26.06%
+yield_WaitForClear_ANGL,+122.7
+etf_WaitForClear_ANGL,+139.2
+price_change_bp_ANGL,+185.6
+coupon_accrual_bp_ANGL,+15.2
+total_vs_etf_bp_ANGL,+200.8
+unranked_ANGL,149.8
+advantage_ANGL,61.6
+return_Etf_FALN,6.17%
+yield_Etf_FALN,−1.6
+return_Yield_FALN,6.19%
+etf_Yield_FALN,+1.6
+return_Recent21_FALN,6.74%
+yield_Recent21_FALN,+55.1
+etf_Recent21_FALN,+56.8
+return_WaitForClear_FALN,6.71%
+yield_WaitForClear_FALN,+52.5
+etf_WaitForClear_FALN,+54.1
+price_change_bp_FALN,+57.6
+coupon_accrual_bp_FALN,−0.8
+total_vs_etf_bp_FALN,+56.8
+unranked_FALN,47.2
+advantage_FALN,2.7
+return_Etf_IFLN,0.94%
+yield_Etf_IFLN,+3.2
+return_Yield_IFLN,0.90%
+etf_Yield_IFLN,−3.2
+return_Recent21_IFLN,1.70%
+yield_Recent21_IFLN,+79.4
+etf_Recent21_IFLN,+76.2
+return_WaitForClear_IFLN,1.70%
+yield_WaitForClear_IFLN,+79.4
+etf_WaitForClear_IFLN,+76.2
+price_change_bp_IFLN,+76.9
+coupon_accrual_bp_IFLN,−0.6
+total_vs_etf_bp_IFLN,+76.2
+unranked_IFLN,72.0
+wp_share,72%
+hudson_share,75%
+observations,460
+priced,459
